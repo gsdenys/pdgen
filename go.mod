@@ -1,6 +1,6 @@
 module github.com/gsdenys/pdgen
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/Xuanwo/go-locale v1.1.0
@@ -9,7 +9,7 @@ require (
 	github.com/rodaine/table v1.0.1
 	github.com/spf13/cobra v1.6.1
 	github.com/stretchr/testify v1.8.1
-	golang.org/x/text v0.4.0
+	golang.org/x/text v0.39.0
 )
 
 require (
